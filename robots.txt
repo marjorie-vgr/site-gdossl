@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://marjorie-vgr.github.io/site-gdossl/sitemap.xml
